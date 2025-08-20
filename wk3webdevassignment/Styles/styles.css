@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, Sans-serif;
+    line-height: 1.6;
+    background-color:aliceblue;
+    color:aqua
+    
+}
+
+/* Header & Navigation */
+header {
+    background:cadetblue;
+    text-align:center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    color:blue;
+}
+/* Sections */
+section {
+    margin: 40px 0;
+    padding: 20px;
+    background:aliceblue;
+    border-radius: 10px;
+    
+}
+
+h2 {
+    margin-bottom: 15px;
+    color:darkblue;
+}
+.section-text{
+    font: size 15px;
+    color:blue;
+}
+
+
+
+
+
